@@ -1,6 +1,6 @@
 // footer.js
 
-document.addEventListener("DOMContentLoaded", function () {
+(function () {
   const footerHTML = `
     <!-- Footer Section Start-->
     <div class="footer-section section bg-dark" style="background-image: url(img/bg/footer-bg.png)">
@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
                         <div class="row">
                             <!-- Footer Widget -->
                             <div class="footer-widget col-lg-4 col-md-6 col-12 mb-40">
-                                <img class="footer-logo" src="img/footer-logo.png" alt="logo">
+                                <img class="footer-logo" src="img/logo.png" alt="logo">
                                 <p>Contrary to popular belief, Lorem Ipsum is nosimply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over Lorem Ipsum is nosimply random text.</p>
                             </div>
 
@@ -45,10 +45,9 @@ document.addEventListener("DOMContentLoaded", function () {
                             <div class="footer-widget col-lg-4 col-md-6 col-12 mb-40">
                                 <h4 class="widget-title">Contact Us</h4>
                                 <ul>
-                                    <li><span>Address:</span> ur address goes here,street Crossroad 123</li>
-                                    <li><span>Phone:</span> +99 859 658 589 . +69 587 456 25</li>
-                                    <li><span>Eax:</span> +55 784 7585 . + 985 698 586</li>
-                                    <li><span>Email:</span> christ@email.com</li>
+                                    <li><span>Address:</span> North Badda, Dhaka, Bangladesh</li>
+                                    <li><span>Phone:</span> +880 167 360 55 24</li>
+                                    <li><span>Email:</span> provritishop@gmail.com</li>
                                 </ul>  
                             </div>
                         </div>
@@ -56,7 +55,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     
                     <!-- Footer Bottom Start -->
                     <div class="footer-bottom section text-center">
-                        <p><a href="https://templateshub.net">Templates Hub</a></p>
+                        <p><a href="https://asalam345.github.io">SuccessCoder</a></p>
                     </div><!-- Footer Bottom End -->
                 </div>
             </div>
@@ -69,4 +68,4 @@ document.addEventListener("DOMContentLoaded", function () {
   if (mainWrapper) {
     mainWrapper.insertAdjacentHTML("beforeend", footerHTML);
   }
-});
+})();
