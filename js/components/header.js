@@ -40,7 +40,7 @@
                                                 <div class="all-cart-product clearfix">
                                                     <div class="single-cart clearfix">
                                                         <div class="cart-image">
-                                                            <a href="product-details.html"><img src="img/cart/1.jpg" alt=""></a>
+                                                            <a href="product-details.html"><img src="img/product/1.jpg" alt=""></a>
                                                         </div>
                                                         <div class="cart-info">
                                                             <h5><a href="product-details.html">Holiday Candle</a></h5>
@@ -50,7 +50,7 @@
                                                     </div>
                                                     <div class="single-cart clearfix">
                                                         <div class="cart-image">
-                                                            <a href="product-details.html"><img src="img/cart/2.jpg" alt=""></a>
+                                                            <a href="product-details.html"><img src="img/product/2.jpg" alt=""></a>
                                                         </div>
                                                         <div class="cart-info">
                                                             <h5><a href="product-details.html">Christmas Tree</a></h5>
