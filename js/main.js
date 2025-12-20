@@ -57,6 +57,7 @@ $('#main-menu').meanmenu({
 var headerSearchForm = $('.header-search-form');
 var searchToggle = $('.search-toggle');
 searchToggle.on('click', function(){
+    debugger
     if( headerSearchForm.hasClass('open') ) {
         headerSearchForm.removeClass('open');
         $(this).html('<i class="ion-ios-search-strong"></i>');
