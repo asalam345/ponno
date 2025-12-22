@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chair Details</title>
+  <style>
+    .chair-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      max-width: 300px;
+      margin: 0 auto;
+    }
+
+    .chair-view {
+      width: 300px;
+      height: 300px;
+      background-image: url('chairs.png'); /* Replace with your actual image path */
+      background-size: 200% 200%; /* Scale image to fit 4 quadrants */
+      border: 1px solid #ddd;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* Position each chair view using background-position */
+    .chair-front {
+      background-position: 0% 0%; /* Top-left */
+    }
+
+    .chair-side-right {
+      background-position: 100% 0%; /* Top-right */
+    }
+
+    .chair-side-left {
+      background-position: 0% 100%; /* Bottom-left */
+    }
+
+    .chair-back {
+      background-position: 100% 100%; /* Bottom-right */
+    }
+  </style>
+</head>
+<body>
+  <div class="chair-container">
+    <div class="chair-view chair-front"></div>
+    <div class="chair-view chair-side-right"></div>
+    <div class="chair-view chair-side-left"></div>
+    <div class="chair-view chair-back"></div>
+  </div>
+</body>
+</html>

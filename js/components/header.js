@@ -91,10 +91,10 @@
                                 <li><a href="shop.html">All Products</a></li>
                                 <li><a href="about.html">about</a></li>
                                 <li><a href="blog.html">blog</a>
-                                    <ul class="sub-menu">
-                                        <li><a href="blog.html">blog page</a></li>
-                                        <li><a href="blog-details.html">blog details</a></li>
-                                    </ul>
+                                    <!--  <ul class="sub-menu">
+                                    //     <li><a href="blog.html">blog page</a></li>
+                                    //     <li><a href="blog-details.html">blog details</a></li>
+                                    // </ul>-->
                                 </li>
                                 <li><a href="contact.html">contact</a></li>
                             </ul>
