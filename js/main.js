@@ -244,6 +244,6 @@ videoPopup.magnificPopup({
 	}
 });
 
-
+//document.querySelector('.custom-video-trigger').addEventListener('click', openVideo);
 
 })(jQuery);	

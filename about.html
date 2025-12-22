@@ -5,13 +5,13 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-     <title>Ponno - Your Online Marketplace</title>
+    <title>Ponno - Your Online Marketplace</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <!-- Favicon -->
     <link rel="shortcut icon" type="image/x-icon" href="img/favicon.ico">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i" rel="stylesheet">
     <!-- CSS
 	============================================ -->
     <!-- Bootstrap CSS -->
@@ -27,237 +27,265 @@
     <script src="js/vendor/modernizr-2.8.3.min.js"></script>
     <style>
         .modal-overlay {
-    display: none; /* Hidden by default */
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0, 0, 0, 0.9);
-    z-index: 1000;
-    justify-content: center;
-    align-items: center;
-}
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
 
-.modal-content {
-    position: relative;
-    width: 80%;
-    max-width: 800px;
-}
+        .modal-content {
+            position: relative;
+            width: 80%;
+            max-width: 800px;
+        }
 
-.modal-content iframe {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-}
+        .modal-content iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+        }
 
-.close-btn {
-    position: absolute;
-    top: -40px;
-    right: 0;
-    color: white;
-    font-size: 30px;
-    cursor: pointer;
-}
+        .close-btn {
+            position: absolute;
+            top: 1px;
+            right: 8px;
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+            z-index: 1;
+        }
+
+        .modal-content {
+            position: relative;
+            width: 350px;
+            /* Vertical width */
+            height: 600px;
+            /* Vertical height */
+            overflow: hidden;
+            /* This crops the iframe! */
+            border-radius: 12px;
+        }
+
+        .modal-content iframe {
+            position: absolute;
+            width: 110%;
+            height: 110%;
+            top: -5%;
+            left: -5%;
+            border: none;
+        }
     </style>
 </head>
 
 <body>
 
-<!-- Main Wrapper Start -->
-<div id="main-wrapper" class="section">
-    
+    <!-- Main Wrapper Start -->
+    <div id="main-wrapper" class="section">
 
-   
-    <!-- Page Banner Section Start-->
-    <div class="page-banner-section section" style="background-image: url(img/bg/page-banner.jpg)">
-        <div class="container">
-            <div class="row">
-                
-                <!-- Page Title Start -->
-                <div class="page-title text-center col">
-                    <h1>About us</h1>
-                </div><!-- Page Title End -->
-                
+
+
+        <!-- Page Banner Section Start-->
+        <div class="page-banner-section section" style="background-image: url(img/bg/page-banner.jpg)">
+            <div class="container">
+                <div class="row">
+
+                    <!-- Page Title Start -->
+                    <div class="page-title text-center col">
+                        <h1>About us</h1>
+                    </div><!-- Page Title End -->
+
+                </div>
             </div>
-        </div>
-    </div><!-- Page Banner Section End-->
-    
-       
-    <!-- About Section Start-->
-    <div class="about-section section pt-120 pb-90">
-        <div class="container">
-            <div class="row flex-row-reverse">
-                
-                <!-- About Image -->
-                <div class="about-image col-lg-6 col-12 mb-30">
-                  <a href="javascript:void(0)" onclick="openVideo()" class="video-popup">
-    <img src="img/about.jpg" alt="Play Video">
-</a>
+        </div><!-- Page Banner Section End-->
 
-<div id="videoModal" class="modal-overlay" onclick="closeVideo()">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <iframe id="videoPlayer" width="560" height="315" 
-            src="" 
-            frameborder="0" 
-            allow="autoplay; encrypted-media; picture-in-picture" 
-            allowfullscreen>
-        </iframe>
-    </div>
-</div>
-                    <!-- <a class="video-popup" href="https://www.youtube.com/shorts/cGoXWugHn1k">
+
+        <!-- About Section Start-->
+        <div class="about-section section pt-120 pb-90">
+            <div class="container">
+                <div class="row flex-row-reverse">
+
+                    <!-- About Image -->
+                    <div class="about-image col-lg-6 col-12 mb-30">
+                        <a href="javascript:void(0)" class="custom-video-trigger" onclick="openVideo()">
+                            <img src="img/about.jpg" alt="Play Video">
+                        </a>
+                        <!-- <div id="videoModal" style="z-index: 9999;display:none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 1000; justify-content: center; align-items: center;">
+  <div style="position: relative; width: 90%; max-width: 600px;">
+    <button onclick="closeVideo()" style="position: absolute; top: -40px; right: 0; background: #fff; border: none; padding: 5px 10px; cursor: pointer;">Close</button>
+    <iframe id="videoFrame" width="100%" height="400" src="" frameborder="0" allowfullscreen></iframe>
+  </div>
+</div> -->
+                        <div id="videoModal" class="modal-overlay" onclick="closeVideo()">
+                            <div class="modal-content">
+                                <span class="close-btn">&times;</span>
+                                <iframe id="videoFrame" width="560" height="315" src="" frameborder="0"
+                                    allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                        <!-- <a class="video-popup" href="https://www.youtube.com/shorts/cGoXWugHn1k">
                         <img src="img/about.jpg" alt=""></a> -->
-                </div>
-                
-                <!-- Mission Content -->
-                <div class="about-content col-lg-6 col-12 mb-30">
-                    <h2>About <span>Christ</span></h2>
-                    <p>There are many variations of passages of Lorem Ipsum available, majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly kn je believable There are manations of passages of Lorem Ipsum available, but the majority ahave suffered ami tar cholnay vulbo na alte ration. majority have suffered alteration in</p>
-                    <a href="#" class="button">Shop Now</a>
-                </div>
-                
-            </div>
-        </div>
-    </div><!-- About Section End-->
-    
-    <!-- Team Section Start-->
-    <div class="team-section section pb-120">
-        <div class="container">
-           
-            <div class="row">
-                <div class="section-title text-center col mb-60">
-                    <h1>Our Team</h1>
+                    </div>
+
+                    <!-- Mission Content -->
+                    <div class="about-content col-lg-6 col-12 mb-30">
+                        <h2>About <span>Christ</span></h2>
+                        <p>There are many variations of passages of Lorem Ipsum available, majority have suffered
+                            alteration in some form, by injected humour, or randomised words which don't look even
+                            slightly kn je believable There are manations of passages of Lorem Ipsum available, but the
+                            majority ahave suffered ami tar cholnay vulbo na alte ration. majority have suffered
+                            alteration in</p>
+                        <a href="#" class="button">Shop Now</a>
+                    </div>
+
                 </div>
             </div>
-            
-            <div class="team-wrapper row">
+        </div><!-- About Section End-->
 
-                <div class="single-team col-lg-3 col-md-6 col-12">
-                    <img src="img/team/1.jpg" alt="team">
-                    <div class="content">
-                        <h4>Terry Soto</h4>
-                        <span>CEO</span>
+        <!-- Team Section Start-->
+        <div class="team-section section pb-120">
+            <div class="container">
+
+                <div class="row">
+                    <div class="section-title text-center col mb-60">
+                        <h1>Our Team</h1>
                     </div>
                 </div>
 
-                <div class="single-team col-lg-3 col-md-6 col-12">
-                    <img src="img/team/2.jpg" alt="team">
-                    <div class="content">
-                        <h4>Maria Lane</h4>
-                        <span>Marketer</span>
-                    </div>
-                </div>
+                <div class="team-wrapper row">
 
-                <div class="single-team col-lg-3 col-md-6 col-12">
-                    <img src="img/team/3.jpg" alt="team">
-                    <div class="content">
-                        <h4>Justin Evans</h4>
-                        <span>developer</span>
+                    <div class="single-team col-lg-3 col-md-6 col-12">
+                        <img src="img/team/1.jpg" alt="team">
+                        <div class="content">
+                            <h4>Terry Soto</h4>
+                            <span>CEO</span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="single-team col-lg-3 col-md-6 col-12">
-                    <img src="img/team/4.jpg" alt="team">
-                    <div class="content">
-                        <h4>Rose Dixon</h4>
-                        <span>Designer</span>
+                    <div class="single-team col-lg-3 col-md-6 col-12">
+                        <img src="img/team/2.jpg" alt="team">
+                        <div class="content">
+                            <h4>Maria Lane</h4>
+                            <span>Marketer</span>
+                        </div>
                     </div>
+
+                    <div class="single-team col-lg-3 col-md-6 col-12">
+                        <img src="img/team/3.jpg" alt="team">
+                        <div class="content">
+                            <h4>Justin Evans</h4>
+                            <span>developer</span>
+                        </div>
+                    </div>
+
+                    <div class="single-team col-lg-3 col-md-6 col-12">
+                        <img src="img/team/4.jpg" alt="team">
+                        <div class="content">
+                            <h4>Rose Dixon</h4>
+                            <span>Designer</span>
+                        </div>
+                    </div>
+
                 </div>
 
             </div>
-            
-        </div>
-    </div><!-- Team Section End-->
-    
-    <!-- Funfact Section Start-->
-    <div class="funfact-section section pb-90">
-        <div class="container">
-            <div class="row">
-               
-                <!-- Single Fact -->
-                <div class="single-fact text-center col-sm-3 col-6 mb-30">
-                    <div class="wrap">
-                        <i class="fa fa-users"></i>
-                        <h2 class="counter">110</h2>
-                        <p>Happy Clients</p>
-                    </div>
-                </div>
-                
-                <!-- Single Fact -->
-                <div class="single-fact text-center col-sm-3 col-6 mb-30">
-                    <div class="wrap">
-                        <i class="fa fa-trophy"></i>
-                        <h2 class="counter">90</h2>
-                        <p>Award Winning</p>
-                    </div>
-                </div>
-                
-                <!-- Single Fact -->
-                <div class="single-fact text-center col-sm-3 col-6 mb-30">
-                    <div class="wrap">
-                        <i class="fa fa-thumbs-up"></i>
-                        <h2 class="counter">230</h2>
-                        <p>Project Done</p>
-                    </div>
-                </div>
-                
-                <!-- Single Fact -->
-                <div class="single-fact text-center col-sm-3 col-6 mb-30">
-                    <div class="wrap">
-                        <i class="fa fa-coffee"></i>
-                        <h2 class="counter">350</h2>
-                        <p>Cups of Coffee</p>
-                    </div>
-                </div>
-                
-            </div>
-        </div>
-    </div><!-- Funfact Section End-->
-    
-    <!-- Client Section Start-->
-    <div class="client-section section pb-90">
-        <div class="container">
-            <div class="row">
-                <div class="col">
-                    
-                    <div class="client-slider text-center">
-                        
-                        <!-- Single Client -->
-                        <div class="single-client"><img src="img/client/1.png" alt="client"></div>
-                        <div class="single-client"><img src="img/client/2.png" alt="client"></div>
-                        <div class="single-client"><img src="img/client/3.png" alt="client"></div>
-                        <div class="single-client"><img src="img/client/4.png" alt="client"></div>
-                        <div class="single-client"><img src="img/client/5.png" alt="client"></div>
-                        <div class="single-client"><img src="img/client/6.png" alt="client"></div>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-    </div><!-- Client Section End-->
+        </div><!-- Team Section End-->
 
-      
-   
+        <!-- Funfact Section Start-->
+        <div class="funfact-section section pb-90">
+            <div class="container">
+                <div class="row">
+
+                    <!-- Single Fact -->
+                    <div class="single-fact text-center col-sm-3 col-6 mb-30">
+                        <div class="wrap">
+                            <i class="fa fa-users"></i>
+                            <h2 class="counter">110</h2>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+
+                    <!-- Single Fact -->
+                    <div class="single-fact text-center col-sm-3 col-6 mb-30">
+                        <div class="wrap">
+                            <i class="fa fa-trophy"></i>
+                            <h2 class="counter">90</h2>
+                            <p>Award Winning</p>
+                        </div>
+                    </div>
+
+                    <!-- Single Fact -->
+                    <div class="single-fact text-center col-sm-3 col-6 mb-30">
+                        <div class="wrap">
+                            <i class="fa fa-thumbs-up"></i>
+                            <h2 class="counter">230</h2>
+                            <p>Project Done</p>
+                        </div>
+                    </div>
+
+                    <!-- Single Fact -->
+                    <div class="single-fact text-center col-sm-3 col-6 mb-30">
+                        <div class="wrap">
+                            <i class="fa fa-coffee"></i>
+                            <h2 class="counter">350</h2>
+                            <p>Cups of Coffee</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div><!-- Funfact Section End-->
+
+        <!-- Client Section Start-->
+        <div class="client-section section pb-90">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+
+                        <div class="client-slider text-center">
+
+                            <!-- Single Client -->
+                            <div class="single-client"><img src="img/client/1.png" alt="client"></div>
+                            <div class="single-client"><img src="img/client/2.png" alt="client"></div>
+                            <div class="single-client"><img src="img/client/3.png" alt="client"></div>
+                            <div class="single-client"><img src="img/client/4.png" alt="client"></div>
+                            <div class="single-client"><img src="img/client/5.png" alt="client"></div>
+                            <div class="single-client"><img src="img/client/6.png" alt="client"></div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div><!-- Client Section End-->
+
+
+
     </div>
-<!-- Main Wrapper End -->
+    <!-- Main Wrapper End -->
 
-<!-- JS
+    <!-- JS
 ============================================ -->
-<script src="js/loadjs.js"></script>
-<script>
-const videoId = "I38EAgGJ6Xo";//"cGoXWugHn1k";
-const modal = document.getElementById('videoModal');
-const player = document.getElementById('videoPlayer');
+    <script src="js/loadjs.js"></script>
+    <script>
+        const modal = document.getElementById('videoModal');
+        const iframe = document.getElementById('videoFrame');
+        const videoId = "I38EAgGJ6Xo";//"cGoXWugHn1k";
+        function openVideo() {
+            iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&rel=0&modestbranding=1&showinfo=0&iv_load_policy=3&controls=1`;
+            modal.style.display = 'flex';
+        }
 
-function openVideo() {
-    // We add autoplay=1 and mute=1 so the browser allows it to start immediately
-    player.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1`;
-    modal.style.display = 'flex';
-}
-
-function closeVideo() {
-    modal.style.display = 'none';
-    player.src = ""; // This stops the video sound from playing in the background
-}
-</script>
+        function closeVideo() {
+            iframe.src = ''; // Stops the video
+            modal.style.display = 'none';
+        }
+    </script>
 </body>
+
 </html>
